@@ -120,10 +120,23 @@ tech-challenge-olist/
     └── ...
 
 📋 Estatísticas Descritivas — Principais Variáveis
-Atraso na Entrega
-MétricaValorMínimocalculado no notebookMáximocalculado no notebookAmplitudecalculado no notebookMédiacalculado no notebookMedianacalculado no notebookDesvio Padrãocalculado no notebook
-Ticket Médio por Pedido
-MétricaValorMínimocalculado no notebookMáximocalculado no notebookAmplitudecalculado no notebookMédiacalculado no notebookMedianacalculado no notebookDesvio Padrãocalculado no notebook
+
+Atraso na Entrega:
+Métrica Valor
+Mínimo  
+Máximo
+Amplitude
+Média
+Mediana
+Desvio Padrão
+
+Ticket Médio por Pedido:
+Métrica Valor Mínimo
+Máximo 
+Amplitude 
+Média
+Mediana 
+Desvio Padrão
 
 Os valores exatos são exibidos ao executar o notebook.
 
