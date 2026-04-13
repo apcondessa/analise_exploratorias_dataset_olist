@@ -62,7 +62,12 @@ Top 10 estados por faturamento
 
 📐 Modelos de Regressão Aplicados
 Para cada variável analisada foram testados e comparados os seguintes modelos:
-ModeloEquaçãoLineary = ax + bQuadráticay = ax² + bx + cCúbicay = ax³ + bx² + cx + dLogarítmicay = a·ln(x) + bPotênciay = a·xᵇ
+Modelo Equação Linear y = ax + b
+Quadrática y = ax² + bx + c
+Cúbica y = ax³ + bx² + cx + d 
+Logarítmica y = a·ln(x) + b
+Potênciay = a·xᵇ
+
 O melhor modelo foi selecionado pelo maior R² e verificado com correlação de Pearson e p-value.
 
 🔮 Previsões Realizadas
@@ -77,7 +82,7 @@ GráficoTipoFaturamento mensal e trimestralLinha + BarrasTicket médio mensalSca
 
 🛠️ Tecnologias Utilizadas
 Python 3.10+
-├── pandas          — manipulação e análise de dados
+├── pandas         — manipulação e análise de dados
 ├── numpy           — operações matemáticas e vetoriais
 ├── matplotlib      — visualizações e gráficos
 ├── seaborn         — gráficos estatísticos
