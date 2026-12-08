@@ -18,13 +18,40 @@ O projeto foi desenvolvido como Tech Challenge e contempla desde a exploração 
 | Pedidos entregues com atraso | **6,8%** |
 | Nota média — entregue no prazo | **4,21** |
 | Nota média — entregue com atraso | **2,26** |
+| Taxa de recompra | **3,05%** |
+| Participação do Sudeste na receita | **64,76%** |
 
 **Insights:**
 1. **O atraso é o principal fator de insatisfação.** Pedidos atrasados recebem praticamente metade da nota dos pedidos entregues no prazo (2,26 vs 4,21), mesmo representando só 6,8% das entregas.
 2. **A receita está concentrada em consumo pessoal e lifestyle.** As 5 categorias que mais faturam são health_beauty, watches_gifts, bed_bath_table, sports_leisure e computers_accessories.
-3. **A operação cresceu de forma consistente.** O volume passou de quase nenhum pedido em 2016 para crescimento acelerado em 2017.
+3. **A receita cresce rápido, mas a recompra é baixa (3,05%).** O negócio depende de adquirir clientes novos continuamente.
+4. **A receita está concentrada no Sudeste (64,76%),** o que é um risco e também uma oportunidade de expansão geográfica.
 
-**Recomendações:** priorizar a redução de atrasos nas rotas e categorias mais críticas, comunicar proativamente o cliente quando houver risco de atraso e usar as categorias de maior receita em ações de recompra e cross-sell.
+**Recomendações:**
+- Definir **SLAs de entrega por marketplace** e monitorar atrasos como KPI, com alerta no dashboard
+- Tornar a **retenção um KPI principal**: CRM, programa de fidelidade e reengajamento por categoria
+- Medir a **margem real por categoria**, separando produto e frete (o ticket médio de R$ 160 inclui frete)
+
+---
+
+## 📊 Dashboard Power BI
+
+Dashboard com 5 páginas, navegação por botões e filtros de período, categoria, região e status do pedido. Modelo em esquema estrela (fato + 4 dimensões) criado a partir do notebook de preparação.
+
+**Capa: visão executiva**
+![Capa](images/01_visao_geral.png)
+
+**Visão Receita: evolução, categorias, ticket médio e estados**
+![Visão Receita](images/02_visao_receita.png)
+
+**Visão Estratégica: volume, recompra e impacto de atraso e frete**
+![Visão Estratégica](images/03_visao_estrategica.png)
+
+**Visão Logística & Operação: pedidos, entregas e atrasos**
+![Visão Logística e Operação](images/04_atraso_satisfacao.png)
+
+**Recomendações & Oportunidades: ações para investidores e CEO**
+![Recomendações e Oportunidades](images/05_recomendacoes_oportunidades.png)
 
 ---
 
@@ -190,7 +217,7 @@ analise_exploratorias_dataset_olist/
 ---
 
 ## 👩‍💻 Autores
-**Ana Paula Machado Condessa** e **Pedro Paulo Goes Alves**
+**Ana Paula Machado Condessa** e **Pedro Alves**
 
 ### Minha contribuição (Ana)
 Participei de todas as etapas do projeto, em conjunto com o Pedro:
