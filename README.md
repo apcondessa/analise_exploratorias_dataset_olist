@@ -190,6 +190,14 @@ analise_exploratorias_dataset_olist/
 ---
 
 ## 👩‍💻 Autores
-**Ana Paula Machado Condessa** e **Pedro Alves**
+**Ana Paula Machado Condessa** e **Pedro Paulo Goes Alves**
+
+### Minha contribuição (Ana)
+Participei de todas as etapas do projeto, em conjunto com o Pedro:
+- Validação de qualidade, tratamento e integração das 9 tabelas
+- Construção da tabela `fato_vendas` e da modelagem em esquema estrela
+- Análise exploratória, estatística e modelos de regressão
+- Desenvolvimento do dashboard em Power BI
+- Interpretação dos resultados e recomendações de negócio
 
 Desenvolvido como parte do Tech Challenge — Pós-Graduação em Data Analytics (FIAP).
