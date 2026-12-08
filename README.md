@@ -7,6 +7,35 @@ O projeto foi desenvolvido como Tech Challenge e contempla desde a exploração 
 
 ---
 
+## 🏆 Principais Resultados
+
+| Indicador | Resultado |
+|---|---|
+| Pedidos analisados | **98.666** |
+| Pedidos entregues | **96.478 (97,8%)** |
+| Receita total (produtos + frete) | **R$ 15,84 milhões** |
+| Ticket médio por pedido | **R$ 160,58** |
+| Pedidos entregues com atraso | **6,8%** |
+| Nota média — entregue no prazo | **4,21** |
+| Nota média — entregue com atraso | **2,26** |
+
+**Insights:**
+1. **O atraso é o principal fator de insatisfação.** Pedidos atrasados recebem praticamente metade da nota dos pedidos entregues no prazo (2,26 vs 4,21), mesmo representando só 6,8% das entregas.
+2. **A receita está concentrada em consumo pessoal e lifestyle.** As 5 categorias que mais faturam são health_beauty, watches_gifts, bed_bath_table, sports_leisure e computers_accessories.
+3. **A operação cresceu de forma consistente.** O volume passou de quase nenhum pedido em 2016 para crescimento acelerado em 2017.
+
+**Recomendações:** priorizar a redução de atrasos nas rotas e categorias mais críticas, comunicar proativamente o cliente quando houver risco de atraso e usar as categorias de maior receita em ações de recompra e cross-sell.
+
+---
+
+## 🧱 Preparação e Modelagem dos Dados
+- Validação de qualidade das 9 tabelas: nulos, duplicados, chaves e relacionamentos
+- Verificação de coerência temporal (nenhum pedido aprovado ou entregue antes da compra)
+- Criação da tabela **fato_vendas** (112.650 linhas, granularidade de item de pedido) com métricas derivadas: receita, dias de entrega, dias de atraso e flag de atraso
+- Modelagem em **esquema estrela** para o Power BI: `fato_vendas` + `dim_clientes`, `dim_produtos`, `dim_vendedores` e `dim_calendario`
+
+---
+
 ## 🗂️ Estrutura do Dataset
 O dataset da Olist é composto por 8 tabelas relacionais com informações de pedidos realizados entre 2016 e 2018:
 
@@ -152,7 +181,7 @@ Python 3.10+
 analise_exploratorias_dataset_olist/
 │
 ├── 📓 Tech_challenge_Analise_exploratoria.ipynb   # Notebook principal com as análises
-├── 📓 Desafio_Fase_1.ipynb                        # [descreva o conteúdo deste notebook]
+├── 📓 Desafio_Fase_1.ipynb                        # Qualidade dos dados, tabela fato + dimensões e KPIs para o Power BI
 └── 📄 README.md                                   # Este arquivo
 ```
 
