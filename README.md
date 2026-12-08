@@ -38,6 +38,8 @@ O projeto foi desenvolvido como Tech Challenge e contempla desde a exploração 
 
 Dashboard com 5 páginas, navegação por botões e filtros de período, categoria, região e status do pedido. Modelo em esquema estrela (fato + 4 dimensões) criado a partir do notebook de preparação.
 
+📥 **Arquivo do dashboard:** [`power_bi/dashboard_olist.pbix`](power_bi/dashboard_olist.pbix). Baixe e abra no [Power BI Desktop](https://www.microsoft.com/pt-br/power-platform/products/power-bi/desktop) (gratuito, Windows).
+
 **Capa: visão executiva**
 ![Capa](images/01_visao_geral.png)
 
@@ -209,6 +211,9 @@ analise_exploratorias_dataset_olist/
 │
 ├── 📓 Tech_challenge_Analise_exploratoria.ipynb   # Notebook principal com as análises
 ├── 📓 Desafio_Fase_1.ipynb                        # Qualidade dos dados, tabela fato + dimensões e KPIs para o Power BI
+├── 📂 power_bi/
+│   └── dashboard_olist.pbix                       # Dashboard Power BI (5 páginas)
+├── 📂 images/                                     # Prints do dashboard
 └── 📄 README.md                                   # Este arquivo
 ```
 
