@@ -66,7 +66,7 @@ Dashboard com 5 páginas, navegação por botões e filtros de período, categor
 ---
 
 ## 🗂️ Estrutura do Dataset
-O dataset da Olist é composto por 8 tabelas relacionais com informações de pedidos realizados entre 2016 e 2018:
+O dataset da Olist tem 9 arquivos CSV (8 tabelas relacionais e 1 tabela de tradução das categorias), com pedidos realizados entre 2016 e 2018:
 
 | Arquivo | Descrição |
 |---|---|
@@ -194,12 +194,14 @@ Python 3.10+
 
 2. Instale as dependências:
    ```bash
-   pip install pandas numpy matplotlib seaborn scipy geopandas scikit-learn
+   pip install -r requirements.txt
    ```
 
 3. Baixe o [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce/data) no Kaggle.
 
-4. Coloque os arquivos CSV na pasta `/content/` (padrão do Google Colab) ou ajuste o caminho no início do notebook.
+4. Os notebooks foram feitos no Google Colab:
+   - `Tech_challenge_Analise_exploratoria.ipynb` lê os CSVs de `/content/`: faça upload dos arquivos no Colab ou troque `/content/` pela pasta onde salvou os CSVs.
+   - `Desafio_Fase_1.ipynb` lê os CSVs de uma pasta do Google Drive: ajuste o caminho nas células de leitura para a sua pasta.
 
 5. Execute o notebook principal, `Tech_challenge_Analise_exploratoria.ipynb`.
 
@@ -214,6 +216,7 @@ analise_exploratorias_dataset_olist/
 ├── 📂 power_bi/
 │   └── dashboard_olist.pbix                       # Dashboard Power BI (5 páginas)
 ├── 📂 images/                                     # Prints do dashboard
+├── 📄 requirements.txt                            # Dependências Python
 └── 📄 README.md                                   # Este arquivo
 ```
 
